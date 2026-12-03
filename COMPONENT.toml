@@ -3,4 +3,4 @@ name = "SigmaOS-reel"
 tier = 4
 description = "Vertical short-video reel player"
 contracts = ['video-reel-editor', 'clip-timeline', 'ffmpeg-cut-shim']
-upstream_inspirations = ['https://github.com/omacom/omareel']
+upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/omareel']
