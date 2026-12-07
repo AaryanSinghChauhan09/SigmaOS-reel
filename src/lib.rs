@@ -11,12 +11,21 @@ pub struct ReelEditor {
 }
 
 impl ReelEditor {
-    pub fn new() -> Self { Self { clips: Vec::new() } }
+    pub fn new() -> Self {
+        Self { clips: Vec::new() }
+    }
     pub fn add_clip(&mut self, path: &str, start: f64, end: f64) {
-        self.clips.push(VideoClip { path: path.into(), start_secs: start, end_secs: end });
+        self.clips.push(VideoClip {
+            path: path.into(),
+            start_secs: start,
+            end_secs: end,
+        });
     }
     pub fn total_duration(&self) -> f64 {
-        self.clips.iter().map(|c| (c.end_secs - c.start_secs).max(0.0)).sum()
+        self.clips
+            .iter()
+            .map(|c| (c.end_secs - c.start_secs).max(0.0))
+            .sum()
     }
 }
 
