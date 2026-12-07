@@ -7,6 +7,6 @@ upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/omareel']
 
 [consolidation]
 status = "consolidated"
-into = "SigmaOS-tools-reel"
+into = "SigmaOS-player"
 date = "2026-12-07"
 note = "Thin scaffold/placeholder consolidated into SigmaOS-tools-reel (working implementation); repo archived (reversible via unarchive)."
