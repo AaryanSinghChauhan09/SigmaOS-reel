@@ -4,3 +4,9 @@ tier = 4
 description = "Vertical short-video reel player"
 contracts = ['video-reel-editor', 'clip-timeline', 'ffmpeg-cut-shim']
 upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/omareel']
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-tools-reel"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-tools-reel (working implementation); repo archived (reversible via unarchive)."
