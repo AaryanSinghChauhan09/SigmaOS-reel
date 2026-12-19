@@ -1,6 +1,6 @@
 ---
 name: sigmaos-reel-maintenance
-description: Maintain SigmaOS-reel (system): Vertical short-video reel player
+description: "Maintain SigmaOS-reel (system): Vertical short-video reel player"
 ---
 
 # SigmaOS-reel Maintenance & Parity Skill
