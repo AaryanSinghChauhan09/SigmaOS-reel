@@ -26,7 +26,7 @@ Use this skill whenever modifying `SigmaOS-reel` code, tests, manifests, or docu
 ## 2. Current Status
 
 - **Working State:** Implemented — see STATUS.md
-- **Maturity:** Unspecified
+- **Maturity:** implemented
 - **Test Evidence:** 4 cargo #[test] cases; see STATUS.md for verification evidence
 - **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
 - **CI Workflows:** ci.yml, component-ci.yml
