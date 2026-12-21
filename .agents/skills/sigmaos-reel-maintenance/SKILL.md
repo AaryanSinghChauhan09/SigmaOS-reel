@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-reel` code, tests, manifests, or docu
 | **Category** | Utilities |
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 4 |
 | **Provides** | None declared |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Unspecified
+- **Test Evidence:** 4 cargo #[test] cases; see STATUS.md for verification evidence
+- **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
+- **CI Workflows:** ci.yml, component-ci.yml
+- **Git State:** `main` @ bf47fcf; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
