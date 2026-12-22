@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-reel
 - **Description:** Vertical short-video reel player
-- **Implementation:** Rust — 1 source file(s), ~227 LOC + 1 shell script(s), ~77 LOC
+- **Implementation:** Rust — 1 source file(s), ~227 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
