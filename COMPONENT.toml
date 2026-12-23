@@ -5,7 +5,7 @@ description = "Vertical short-video reel player"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['video-reel-editor', 'clip-timeline', 'ffmpeg-cut-shim']
-upstream_inspirations = ['https://github.com/AaryanSinghChauhan09/omareel']
+upstream = ["https://github.com/AaryanSinghChauhan09/omareel"]
 
 [consolidation]
 status = "consolidated"
